@@ -3,6 +3,7 @@
 
 ## Vérifier la version de python
 **python --version**
+
 Python 3.12.10
 
 ## Créer l'environnemnt virtuel
@@ -16,4 +17,5 @@ Python 3.12.10
 
 ## Verifier la version d'Ambulon 
 **ambulon --version**
+
 Ambulon version 2.0.7
