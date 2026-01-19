@@ -8,8 +8,11 @@ Python 3.12.10
 
 ## Créer l'environnemnt virtuel
 **mkdir python_envs**
+
 **cd python_envs**
+
 **python -m venv ambulon_env**
+
 **ambulon_env\Scripts\activate.bat**
 
 ## Installer Ambulon
