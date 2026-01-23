@@ -22,12 +22,21 @@ Python 3.12.10
 **ambulon --version**
 Ambulon version 3.0.0
 
+## Proposition d'organisation
+C:\Users\user\projects
+   - ambulon
+      - config
+   - gitlab # differents dépots gitlab code/wiki
+      - sireines
+      - sireines.wiki
+      ...
+       - 
 ## Definir la variable d'environnement AMBULON_HOME
 **Cette variable d'environnement permet d'avoir accès à la configuration de tous les outils d'ambulon, quelque soit l'endroit om l'appel d'ambulon se fait%
 (ambulon_env) C:\Users\user\projects\gitlab>echo %AMBULON_HOME%
 C:\Users\user\projects\ambulon
 
-## Pour l'utilsation de gitlab-clone
+## Pour l'utilisation de gitlab-clone
 **s'assurer que le repertoire config est bien accessible, soit par la variable d'environnement AMBULON_HOME soit en étant dans un repertoire de lancement où figure le repertoire connfig**
 Pour information, le repertoire config comporte ces fichiers, propres à chaque outil
 
