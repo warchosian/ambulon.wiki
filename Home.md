@@ -32,17 +32,19 @@ C:\Users\user\projects\ambulon
 Pour information, le repertoire config comporte ces fichiers, propres à chaque outil
 
 (ambulon_env) C:\Users\user\projects\ambulon>tree /F /A config
-Structure du dossier pour le volume SYSTEM
-Le numéro de série du volume est 0000007B 8877:4110
-C:\USERS\USER\PROJECTS\AMBULON\CONFIG
-    gitlab.yaml
-    gitlab.yaml.example
-    piag.yaml
-    piag.yaml.example
-    README.md
-    wikisi.yaml
-    wikisi.yaml.example
 
+Structure du dossier pour le volume SYSTEM
+
+Le numéro de série du volume est 0000007B 8877:4110
+
+C:\USERS\USER\PROJECTS\AMBULON\CONFIG
+    - gitlab.yaml
+    - gitlab.yaml.example
+    - piag.yaml
+    - piag.yaml.example
+    - README.md
+    - wikisi.yaml
+    - wikisi.yaml.example
 
 **ouvrir le fichier config\gitlab.yaml**
 **mettre à jour le token d'accès à Gitlab
