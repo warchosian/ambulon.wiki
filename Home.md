@@ -40,6 +40,7 @@ C:\Users\user\projects\ambulon
 **s'assurer que le repertoire config est bien accessible, soit par la variable d'environnement AMBULON_HOME soit en étant dans un repertoire de lancement où figure le repertoire config**
 Pour information, le repertoire config comporte ces fichiers, propres à chaque outil
 
+```text
 (ambulon_env) C:\Users\user\projects\ambulon>tree /F /A config
 
 Structure du dossier pour le volume SYSTEM
@@ -54,6 +55,7 @@ C:\USERS\USER\PROJECTS\AMBULON\CONFIG
     - README.md
     - wikisi.yaml
     - wikisi.yaml.example
+```
 
 **ouvrir le fichier config\gitlab.yaml**
 **mettre à jour le token d'accès à Gitlab
