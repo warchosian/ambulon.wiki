@@ -6,7 +6,7 @@
 
 Python 3.12.10
 
-## Créer l'environnemnt virtuel
+## Créer l'environnement virtuel
 **mkdir python_envs**
 
 **cd python_envs**
@@ -37,7 +37,7 @@ C:\Users\user\projects
 C:\Users\user\projects\ambulon
 
 ## Pour l'utilisation de gitlab-clone
-**s'assurer que le repertoire config est bien accessible, soit par la variable d'environnement AMBULON_HOME soit en étant dans un repertoire de lancement où figure le repertoire connfig**
+**s'assurer que le repertoire config est bien accessible, soit par la variable d'environnement AMBULON_HOME soit en étant dans un repertoire de lancement où figure le repertoire config**
 Pour information, le repertoire config comporte ces fichiers, propres à chaque outil
 
 (ambulon_env) C:\Users\user\projects\ambulon>tree /F /A config
