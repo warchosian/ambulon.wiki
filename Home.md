@@ -15,8 +15,8 @@ Python 3.12.10
 
 **ambulon_env\Scripts\activate.bat**
 
-## Installer Ambulon
-**pip install https://github.com/warchosian/ambulon/raw/refactor/rag-architecture/dist/ambulon-2.0.7-py3-none-any.whl**
+## Installer Ambulon (ici pour la version 3.0.4)
+**pip install pip install https://github.com/warchosian/ambulon/raw/main/dist/ambulon-3.0.4-py3-none-any.whl**
 
 ## Verifier la version d'Ambulon 
 **ambulon --version**
