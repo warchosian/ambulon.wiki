@@ -114,11 +114,94 @@ DEBUG: app.cli.cli main() function entered.
 ```
 
 **tree /F wikisi-data**
+```text
 Structure du dossier pour le volume Seagate-APPSAVE
-Le numéro de série du volume est 0000003C 0061:268F
+Le numéro de série du volume est 000000BF 0061:268F
 G:\WARCHOLIFE\WARCHODEVPLACE\GITLAB_APPLICATIONS\AMBULON\WIKISI-DATA
     applicationsIA.json
-    applicationsIA.json.md
     applicationsIA_mini.json
     enumerations.json
-    enumerations.json.md
+
+Aucun sous-dossier existant
+```text
+
+## Extraire une application (ex SIREINES)
+**cd wikisi-data**
+**ambulon wikisi-extract applicationsIA_mini.json --name SIREINES**
+```text
+DEBUG: app.cli.cli main() function entered.
+2026-02-13 09:38:21,493 [INFO] app.wikisi.commands.wikisi_extract_json: [START] Starting wikisi-extract-json module.
+2026-02-13 09:38:21,631 [INFO] app.wikisi.core.extractor: [FILTER] Nom 'SIREINES' -> 1 resultat(s)
+2026-02-13 09:38:21,632 [INFO] app.wikisi.core.extractor: [INFO] Extracting 1 application(s) to JSON...
+2026-02-13 09:38:21,633 [INFO] app.wikisi.core.extractor: [INFO] Input:  applicationsIA_mini.json
+2026-02-13 09:38:21,633 [INFO] app.wikisi.core.extractor: [INFO] Output: applicationsIA_mini_SIREINES.json
+2026-02-13 09:38:21,703 [INFO] app.wikisi.core.extractor: [INFO] Wrote 6750 bytes to applicationsIA_mini_SIREINES.json
+2026-02-13 09:38:21,703 [INFO] app.wikisi.core.extractor: [INFO] Metadata included: Yes
+2026-02-13 09:38:21,703 [INFO] app.wikisi.core.extractor: [SUCCESS] JSON file created: applicationsIA_mini_SIREINES.json
+2026-02-13 09:38:21,704 [INFO] app.wikisi.core.extractor:           Contains 1 application(s) (0.1% of original)
+2026-02-13 09:38:21,704 [INFO] app.wikisi.core.extractor:           Metadata: Included
+
+✓ Extraction successful!
+```
+
+-> JSON file created: applicationsIA_mini_SIREINES.json
+
+
+## wikisi-extract a de nombreuses options
+**ambulon wikisi-extract --help**
+```text
+DEBUG: app.cli.cli main() function entered.
+usage: ambulon [-h] [--output OUTPUT] [--config CONFIG] [--verbose] [--quiet] [--range RANGE] [--name NAME] [--id ID]
+               [--preserve-structure] [--no-preserve-structure] [--include-metadata] [--no-include-metadata]
+               [--split-dir SPLIT_DIR]
+               input_file
+
+Extracts and filters applications from a JSON file, creating a new JSON file with only the selected applications. Supports
+filtering by range, name, or ID. Configuration Hierarchy (from highest to lowest priority): 1. Command-line arguments 2. YAML      
+configuration file (--config, e.g., config/wikisi.yaml) 3. Environment variables (e.g., WIKISI_EXTRACT_PRESERVE_STRUCTURE) 4.      
+Default values
+
+positional arguments:
+  input_file            Path to input JSON file.
+
+options:
+  -h, --help            show this help message and exit
+  --output OUTPUT, -o OUTPUT
+                        Output JSON file path (default: input_FILTER.json, or input.json without filter).
+  --config CONFIG, -c CONFIG
+                        Path to a YAML configuration file (e.g., config/wikisi.yaml).
+  --verbose, -v         Enable verbose logging.
+  --quiet, -q           Suppress most output messages.
+  --range RANGE, -r RANGE
+                        Select range of applications (e.g., "1-3", "-5" for last 5, "10-" from 10 to end).
+  --name NAME, -n NAME  Filter applications by name (case-insensitive substring match).
+  --id ID, -i ID        Filter applications by ID (case-insensitive substring match).
+  --preserve-structure  Preserve original JSON structure (default: True).
+  --no-preserve-structure
+                        Do not preserve original JSON structure.
+  --include-metadata    Include metadata in output JSON (default: True).
+  --no-include-metadata
+                        Do not include metadata in output JSON.
+  --split-dir SPLIT_DIR
+                        Directory to generate separate files for each application.
+```
+
+## Convertir un json en md (par ex applicationsIA_mini_SIREINES.json)
+Ceci pour alimenter le RAG
+**ambulon json2md applicationsIA_mini_SIREINES.json**   
+```text
+DEBUG: app.cli.cli main() function entered.
+[SUCCESS] Markdown file created: applicationsIA_mini_SIREINES.md
+```
+
+## Generation de fichier html à partir de fichier markdown contenant des diagrammes (plantuml, mermaid, graphviz,...)
+**ambulon md2html doc\analyse.md** 
+```text
+DEBUG: app.cli.cli main() function entered.
+2026-02-13 10:33:50,127 [INFO] app.conversion.commands.md2html: md2html PlantUML context: method=kroki, java_available=True, env_checked=True, env_jar_present=True, env_jar_exists=True, env_jar_path=G:/WarchoLife/WarchoDevplace/Gitlab_Applications/tools/plantuml/plantuml-1.2026.1.jar, cli_jar_present=False, cli_jar_exists=False, cli_jar_path=None
+2026-02-13 10:33:50,127 [INFO] app.conversion.commands.md2html: md2html PlantUML mode: kroki
+2026-02-13 10:33:55,099 [INFO] app.conversion.commands.md2html: ✓ Conversion md2html reussie !
+2026-02-13 10:33:55,099 [INFO] app.conversion.commands.md2html: Fichier produit : doc\analyse.html
+2026-02-13 10:33:55,100 [INFO] app.conversion.commands.md2html: All 6 diagrams converted to SVG successfully
+```
+
