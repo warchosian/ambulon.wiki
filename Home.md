@@ -194,7 +194,7 @@ DEBUG: app.cli.cli main() function entered.
 [SUCCESS] Markdown file created: applicationsIA_mini_SIREINES.md
 ```
 
-## Generation de fichier html à partir de fichier markdown contenant des diagrammes (plantuml, mermaid, graphviz,...)
+## Generation de fichier html (en mode kroki) à partir de fichier markdown contenant des diagrammes (plantuml, mermaid, graphviz,...)
 **ambulon md2html doc\analyse.md** 
 ```text
 DEBUG: app.cli.cli main() function entered.
@@ -203,5 +203,16 @@ DEBUG: app.cli.cli main() function entered.
 2026-02-13 10:33:55,099 [INFO] app.conversion.commands.md2html: ✓ Conversion md2html reussie !
 2026-02-13 10:33:55,099 [INFO] app.conversion.commands.md2html: Fichier produit : doc\analyse.html
 2026-02-13 10:33:55,100 [INFO] app.conversion.commands.md2html: All 6 diagrams converted to SVG successfully
+```
+
+## Generation de fichier html (en mode jar) à partir de fichier markdown contenant des diagrammes (plantuml, mermaid, graphviz,...)
+**ambulon md2html doc\analyse.md --plantuml-method jar**
+```text
+DEBUG: app.cli.cli main() function entered.
+2026-02-13 10:40:57,795 [INFO] app.conversion.commands.md2html: md2html PlantUML context: method=jar, java_available=True, env_checked=True, env_jar_present=True, env_jar_exists=True, env_jar_path=G:/WarchoLife/WarchoDevplace/Gitlab_Applications/tools/plantuml/plantuml-1.2026.1.jar, cli_jar_present=False, cli_jar_exists=False, cli_jar_path=None
+2026-02-13 10:40:57,795 [INFO] app.conversion.commands.md2html: md2html PlantUML mode: jar
+2026-02-13 10:41:09,328 [INFO] app.conversion.commands.md2html: ✓ Conversion md2html reussie !
+2026-02-13 10:41:09,328 [INFO] app.conversion.commands.md2html: Fichier produit : doc\analyse.html
+2026-02-13 10:41:09,328 [INFO] app.conversion.commands.md2html: All 6 diagrams converted to SVG successfully
 ```
 
