@@ -63,22 +63,22 @@ token: "glpat-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" # Replace with your GitLab Pe
 **mettre à jour cette ligne en faisant attention de mettre des / pour la séparations des répértoires (adapter à votre contexte)**
 base_clone_dir: "C:/Users/user/projects/gitlab"
 
-**exemple d'execution**
-ambulon_env) C:\Users\user\projects\gitlab>ambulon gitlab-clone
+**ambulon gitlab-clone**
+```text
 DEBUG: app.cli.cli main() function entered.
 2026-01-23 09:24:50,956 [INFO] app.core.config_loader: [CONFIG] v3.0.0 resolved: C:\Users\user\projects\ambulon\config\gitlab.yaml (base=C:\Users\user\projects\ambulon, source=AMBULON_HOME)
 2026-01-23 09:24:50,966 [INFO] app.gitlab.commands.gitlab_clone: Found 2 repositories to process.
 2026-01-23 09:24:50,967 [INFO] app.gitlab.commands.gitlab_clone: Cloning 'sireines.wiki' from 'https://gitlab-forge.din.developpement-durable.gouv.fr/snum/pnm3/produits/rh/sireines/sireines.wiki.git'...
 2026-01-23 09:24:54,850 [INFO] app.gitlab.commands.gitlab_clone: Successfully cloned 'sireines.wiki'.
 2026-01-23 09:24:54,852 [INFO] app.gitlab.core.monofile: Flattening wiki repo C:\Users\user\projects\gitlab\sireines.wiki -> C:\Users\user\projects\gitlab\sireines.rag\sireines.wiki-flattened
+```
 
 **La ligne de début de log indique ici que la localisation de config est bien résolue**
 2026-01-23 09:24:50,956 [INFO] app.core.config_loader: [CONFIG] v3.0.0 resolved: C:\Users\user\projects\ambulon\config\gitlab.yaml (base=C:\Users\user\projects\ambulon, source=AMBULON_HOME)
 
 ---------------
 
-##ambulon wikisi-sync-api##
-
+**ambulon wikisi-sync-api**
 DEBUG: app.cli.cli main() function entered.
 2026-02-13 08:55:40,377 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
 2026-02-13 08:55:40,377 [WARNING] app.wikisi.commands.wikisi_sync_api: Warning: WikiSI API Token is not configured. API requests might fail if authentication is required.
@@ -98,8 +98,8 @@ DEBUG: app.cli.cli main() function entered.
 
 Si le VPN est bien en place
 
-##ambulon wikisi-sync-api##
-
+**ambulon wikisi-sync-api**
+```text
 DEBUG: app.cli.cli main() function entered.
 2026-02-13 08:59:46,792 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
 2026-02-13 08:59:46,794 [WARNING] app.wikisi.commands.wikisi_sync_api: Warning: WikiSI API Token is not configured. API requests might fail if authentication is required.
@@ -110,9 +110,9 @@ DEBUG: app.cli.cli main() function entered.
 2026-02-13 09:01:24,366 [INFO] app.wikisi.core.api_client: Fichier 'wikisi-data\applicationsIA.json' construit et chargé.
 2026-02-13 09:01:24,780 [INFO] app.wikisi.core.api_client: Fichier 'wikisi-data\applicationsIA_mini.json' construit et chargé.
 2026-02-13 09:01:24,783 [INFO] app.wikisi.commands.wikisi_sync_api: [SUCCESS] WikiSI API synchronization completed.
+```
 
-##tree /F wikisi-data##
-
+**tree /F wikisi-data**
 Structure du dossier pour le volume Seagate-APPSAVE
 Le numéro de série du volume est 0000003C 0061:268F
 G:\WARCHOLIFE\WARCHODEVPLACE\GITLAB_APPLICATIONS\AMBULON\WIKISI-DATA
