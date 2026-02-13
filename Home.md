@@ -75,4 +75,45 @@ DEBUG: app.cli.cli main() function entered.
 **La ligne de début de log indique ici que la localisation de config est bien résolue**
 2026-01-23 09:24:50,956 [INFO] app.core.config_loader: [CONFIG] v3.0.0 resolved: C:\Users\user\projects\ambulon\config\gitlab.yaml (base=C:\Users\user\projects\ambulon, source=AMBULON_HOME)
 
+---------------
 
+##ambulon wikisi-sync-api##
+DEBUG: app.cli.cli main() function entered.
+2026-02-13 08:55:40,377 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
+2026-02-13 08:55:40,377 [WARNING] app.wikisi.commands.wikisi_sync_api: Warning: WikiSI API Token is not configured. API requests might fail if authentication is required.
+2026-02-13 08:55:40,379 [INFO] app.wikisi.core.api_client: Fichier 'wikisi-data\enumerations.json' trouvé et chargé.
+2026-02-13 08:55:40,439 [INFO] app.wikisi.commands.wikisi_sync_api: Synchronizing enumerations from WikiSI API...
+2026-02-13 08:55:40,504 [ERROR] app.wikisi.commands.wikisi_sync_api: ================================================================================
+2026-02-13 08:55:40,506 [ERROR] app.wikisi.commands.wikisi_sync_api: Erreur de connexion: Impossible de résoudre le nom de domaine WikiSI
+2026-02-13 08:55:40,506 [ERROR] app.wikisi.commands.wikisi_sync_api:
+2026-02-13 08:55:40,507 [ERROR] app.wikisi.commands.wikisi_sync_api: CAUSE PROBABLE:
+2026-02-13 08:55:40,507 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Vous devez être connecté au VPN pour accéder au serveur WikiSI       
+2026-02-13 08:55:40,507 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Vérifiez que votre connexion VPN est active
+2026-02-13 08:55:40,508 [ERROR] app.wikisi.commands.wikisi_sync_api:
+2026-02-13 08:55:40,508 [ERROR] app.wikisi.commands.wikisi_sync_api: SI LE PROBLEME PERSISTE:
+2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Le serveur WikiSI (wikisi.e2.rie.gouv.fr) n'est peut-être pas atteignable
+2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Contactez l'administrateur système
+2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api: ================================================================================
+
+Si le VPN est bien en place
+##ambulon wikisi-sync-api##
+DEBUG: app.cli.cli main() function entered.
+2026-02-13 08:59:46,792 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
+2026-02-13 08:59:46,794 [WARNING] app.wikisi.commands.wikisi_sync_api: Warning: WikiSI API Token is not configured. API requests might fail if authentication is required.
+2026-02-13 08:59:46,823 [INFO] app.wikisi.core.api_client: Fichier 'wikisi-data\enumerations.json' trouvé et chargé.
+2026-02-13 08:59:46,855 [INFO] app.wikisi.commands.wikisi_sync_api: Synchronizing enumerations from WikiSI API...
+2026-02-13 08:59:59,592 [INFO] app.wikisi.commands.wikisi_sync_api: Synchronizing applications from WikiSI API...
+2026-02-13 09:01:22,609 [INFO] app.wikisi.commands.wikisi_sync_api: Generating AI-ready application formats...
+2026-02-13 09:01:24,366 [INFO] app.wikisi.core.api_client: Fichier 'wikisi-data\applicationsIA.json' construit et chargé.
+2026-02-13 09:01:24,780 [INFO] app.wikisi.core.api_client: Fichier 'wikisi-data\applicationsIA_mini.json' construit et chargé.
+2026-02-13 09:01:24,783 [INFO] app.wikisi.commands.wikisi_sync_api: [SUCCESS] WikiSI API synchronization completed.
+
+##tree /F wikisi-data##
+Structure du dossier pour le volume Seagate-APPSAVE
+Le numéro de série du volume est 0000003C 0061:268F
+G:\WARCHOLIFE\WARCHODEVPLACE\GITLAB_APPLICATIONS\AMBULON\WIKISI-DATA
+    applicationsIA.json
+    applicationsIA.json.md
+    applicationsIA_mini.json
+    enumerations.json
+    enumerations.json.md
