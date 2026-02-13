@@ -78,6 +78,7 @@ DEBUG: app.cli.cli main() function entered.
 ---------------
 
 ##ambulon wikisi-sync-api##
+
 DEBUG: app.cli.cli main() function entered.
 2026-02-13 08:55:40,377 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
 2026-02-13 08:55:40,377 [WARNING] app.wikisi.commands.wikisi_sync_api: Warning: WikiSI API Token is not configured. API requests might fail if authentication is required.
@@ -96,7 +97,9 @@ DEBUG: app.cli.cli main() function entered.
 2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api: ================================================================================
 
 Si le VPN est bien en place
+
 ##ambulon wikisi-sync-api##
+
 DEBUG: app.cli.cli main() function entered.
 2026-02-13 08:59:46,792 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
 2026-02-13 08:59:46,794 [WARNING] app.wikisi.commands.wikisi_sync_api: Warning: WikiSI API Token is not configured. API requests might fail if authentication is required.
@@ -109,6 +112,7 @@ DEBUG: app.cli.cli main() function entered.
 2026-02-13 09:01:24,783 [INFO] app.wikisi.commands.wikisi_sync_api: [SUCCESS] WikiSI API synchronization completed.
 
 ##tree /F wikisi-data##
+
 Structure du dossier pour le volume Seagate-APPSAVE
 Le numéro de série du volume est 0000003C 0061:268F
 G:\WARCHOLIFE\WARCHODEVPLACE\GITLAB_APPLICATIONS\AMBULON\WIKISI-DATA
