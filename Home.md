@@ -1,4 +1,4 @@
-# Welcome to the ambulon wiki!
+# Bienvenue sur la WIKI d'Ambulon !
 
 
 ## Vérifier la version de python
@@ -119,6 +119,7 @@ DEBUG: app.cli.cli main() function entered.
 ```
 
 **tree /F wikisi-data**
+
 ```text
 Structure du dossier pour le volume Seagate-APPSAVE
 Le numéro de série du volume est 000000BF 0061:268F
@@ -132,6 +133,7 @@ Aucun sous-dossier existant
 
 ## Extraire une application (ex SIREINES)
 **cd wikisi-data**
+
 **ambulon wikisi-extract applicationsIA_mini.json --name SIREINES**
 ```text
 DEBUG: app.cli.cli main() function entered.
@@ -193,6 +195,7 @@ options:
 
 ## Convertir un json en md (par ex applicationsIA_mini_SIREINES.json)
 Ceci pour alimenter le RAG
+
 **ambulon json2md applicationsIA_mini_SIREINES.json**   
 ```text
 DEBUG: app.cli.cli main() function entered.
@@ -201,6 +204,7 @@ DEBUG: app.cli.cli main() function entered.
 
 ## Generation de fichier html (en mode kroki) à partir de fichier markdown contenant des diagrammes (plantuml, mermaid, graphviz,...)
 **ambulon md2html doc\analyse.md** 
+
 ```text
 DEBUG: app.cli.cli main() function entered.
 2026-02-13 10:33:50,127 [INFO] app.conversion.commands.md2html: md2html PlantUML context: method=kroki, java_available=True, env_checked=True, env_jar_present=True, env_jar_exists=True, env_jar_path=G:/WarchoLife/WarchoDevplace/Gitlab_Applications/tools/plantuml/plantuml-1.2026.1.jar, cli_jar_present=False, cli_jar_exists=False, cli_jar_path=None
