@@ -63,8 +63,12 @@ token: "glpat-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" # Replace with your GitLab Pe
 **mettre à jour cette ligne en faisant attention de mettre des / pour la séparations des répértoires (adapter à votre contexte)**
 base_clone_dir: "C:/Users/user/projects/gitlab"
 
+**mkdir gitlab**
+
 **cd gitlab**
+
 **ambulon gitlab-clone -o .**
+
 ```text
 DEBUG: app.cli.cli main() function entered.
 2026-01-23 09:24:50,956 [INFO] app.core.config_loader: [CONFIG] v3.0.0 resolved: C:\Users\user\projects\ambulon\config\gitlab.yaml (base=C:\Users\user\projects\ambulon, source=AMBULON_HOME)
