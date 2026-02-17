@@ -82,6 +82,7 @@ DEBUG: app.cli.cli main() function entered.
 - Cas défavorable : le VPN n'est pas activé
 
 **ambulon wikisi-sync-api**
+
 ```text
 DEBUG: app.cli.cli main() function entered.
 2026-02-13 08:55:40,377 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
@@ -101,7 +102,9 @@ DEBUG: app.cli.cli main() function entered.
 2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api: ================================================================================
 ```
 - Cas favorable : le VPN est bien en place
+
 **ambulon wikisi-sync-api**
+
 ```text
 DEBUG: app.cli.cli main() function entered.
 2026-02-13 08:59:46,792 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
@@ -125,7 +128,7 @@ G:\WARCHOLIFE\WARCHODEVPLACE\GITLAB_APPLICATIONS\AMBULON\WIKISI-DATA
     enumerations.json
 
 Aucun sous-dossier existant
-```text
+```
 
 ## Extraire une application (ex SIREINES)
 **cd wikisi-data**
