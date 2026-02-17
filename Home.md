@@ -85,28 +85,7 @@ DEBUG: app.cli.cli main() function entered.
 
 ---------------
 ## Recuperation des informations de la WIKISI
-- Cas défavorable : le VPN n'est pas activé
 
-**ambulon wikisi-sync-api**
-
-```text
-DEBUG: app.cli.cli main() function entered.
-2026-02-13 08:55:40,377 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
-2026-02-13 08:55:40,377 [WARNING] app.wikisi.commands.wikisi_sync_api: Warning: WikiSI API Token is not configured. API requests might fail if authentication is required.
-2026-02-13 08:55:40,379 [INFO] app.wikisi.core.api_client: Fichier 'wikisi-data\enumerations.json' trouvé et chargé.
-2026-02-13 08:55:40,439 [INFO] app.wikisi.commands.wikisi_sync_api: Synchronizing enumerations from WikiSI API...
-2026-02-13 08:55:40,504 [ERROR] app.wikisi.commands.wikisi_sync_api: ================================================================================
-2026-02-13 08:55:40,506 [ERROR] app.wikisi.commands.wikisi_sync_api: Erreur de connexion: Impossible de résoudre le nom de domaine WikiSI
-2026-02-13 08:55:40,506 [ERROR] app.wikisi.commands.wikisi_sync_api:
-2026-02-13 08:55:40,507 [ERROR] app.wikisi.commands.wikisi_sync_api: CAUSE PROBABLE:
-2026-02-13 08:55:40,507 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Vous devez être connecté au VPN pour accéder au serveur WikiSI       
-2026-02-13 08:55:40,507 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Vérifiez que votre connexion VPN est active
-2026-02-13 08:55:40,508 [ERROR] app.wikisi.commands.wikisi_sync_api:
-2026-02-13 08:55:40,508 [ERROR] app.wikisi.commands.wikisi_sync_api: SI LE PROBLEME PERSISTE:
-2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Le serveur WikiSI (wikisi.e2.rie.gouv.fr) n'est peut-être pas atteignable
-2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Contactez l'administrateur système
-2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api: ================================================================================
-```
 - Cas favorable : le VPN est bien en place
 
 **ambulon wikisi-sync-api**
@@ -136,7 +115,28 @@ G:\WARCHOLIFE\WARCHODEVPLACE\GITLAB_APPLICATIONS\AMBULON\WIKISI-DATA
 
 Aucun sous-dossier existant
 ```
+- Cas défavorable : le VPN n'est pas activé : ùessages d'erreur obtenus
 
+**ambulon wikisi-sync-api**
+
+```text
+DEBUG: app.cli.cli main() function entered.
+2026-02-13 08:55:40,377 [INFO] app.wikisi.commands.wikisi_sync_api: [START] Starting wikisi-sync-api module.
+2026-02-13 08:55:40,377 [WARNING] app.wikisi.commands.wikisi_sync_api: Warning: WikiSI API Token is not configured. API requests might fail if authentication is required.
+2026-02-13 08:55:40,379 [INFO] app.wikisi.core.api_client: Fichier 'wikisi-data\enumerations.json' trouvé et chargé.
+2026-02-13 08:55:40,439 [INFO] app.wikisi.commands.wikisi_sync_api: Synchronizing enumerations from WikiSI API...
+2026-02-13 08:55:40,504 [ERROR] app.wikisi.commands.wikisi_sync_api: ================================================================================
+2026-02-13 08:55:40,506 [ERROR] app.wikisi.commands.wikisi_sync_api: Erreur de connexion: Impossible de résoudre le nom de domaine WikiSI
+2026-02-13 08:55:40,506 [ERROR] app.wikisi.commands.wikisi_sync_api:
+2026-02-13 08:55:40,507 [ERROR] app.wikisi.commands.wikisi_sync_api: CAUSE PROBABLE:
+2026-02-13 08:55:40,507 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Vous devez être connecté au VPN pour accéder au serveur WikiSI       
+2026-02-13 08:55:40,507 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Vérifiez que votre connexion VPN est active
+2026-02-13 08:55:40,508 [ERROR] app.wikisi.commands.wikisi_sync_api:
+2026-02-13 08:55:40,508 [ERROR] app.wikisi.commands.wikisi_sync_api: SI LE PROBLEME PERSISTE:
+2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Le serveur WikiSI (wikisi.e2.rie.gouv.fr) n'est peut-être pas atteignable
+2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api:   - Contactez l'administrateur système
+2026-02-13 08:55:40,509 [ERROR] app.wikisi.commands.wikisi_sync_api: ================================================================================
+```
 ## Extraire une application (ex SIREINES)
 **cd wikisi-data**
 
