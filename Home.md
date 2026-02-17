@@ -41,7 +41,9 @@ C:\Users\user\projects\ambulon
 Pour information, le repertoire config comporte ces fichiers, propres à chaque outil
 
 ```text
-(ambulon_env) C:\Users\user\projects\ambulon>tree /F /A config
+(ambulon_env) C:\Users\user\projects\ambulon>
+
+**tree /F /A config**
 
 Structure du dossier pour le volume SYSTEM
 
